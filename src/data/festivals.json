@@ -1,0 +1,37 @@
+[
+  {
+    "slug": "primavera-sound",
+    "name": "Primavera Sound",
+    "city": "Barcelona",
+    "country": "ES",
+    "website": "https://www.primaverasound.com"
+  },
+  {
+    "slug": "mad-cool",
+    "name": "Mad Cool",
+    "city": "Madrid",
+    "country": "ES",
+    "website": "https://madcoolfestival.es"
+  },
+  {
+    "slug": "bilbao-bbk-live",
+    "name": "Bilbao BBK Live",
+    "city": "Bilbao",
+    "country": "ES",
+    "website": "https://bilbaobbklive.com"
+  },
+  {
+    "slug": "cruilla",
+    "name": "Cruïlla",
+    "city": "Barcelona",
+    "country": "ES",
+    "website": "https://www.cruillabarcelona.com"
+  },
+  {
+    "slug": "low-festival",
+    "name": "Low Festival",
+    "city": "Benidorm",
+    "country": "ES",
+    "website": "https://lowfestival.es"
+  }
+]
