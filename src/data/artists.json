@@ -4,6 +4,10 @@
     "name": "&lt;span style=\"font-size:27px;\"&gt;Guitarricadelafuente&lt;/span&gt;"
   },
   {
+    "slug": "091",
+    "name": "091"
+  },
+  {
     "slug": "100-gecs",
     "name": "100 gecs"
   },
@@ -24,6 +28,10 @@
     "name": "A. G. Cook"
   },
   {
+    "slug": "aaarmstrong",
+    "name": "AAArmstrong"
+  },
+  {
     "slug": "abbath",
     "name": "Abbath"
   },
@@ -34,6 +42,10 @@
   {
     "slug": "acid-arab",
     "name": "Acid Arab"
+  },
+  {
+    "slug": "actress",
+    "name": "Actress"
   },
   {
     "slug": "addison-rae",
@@ -56,8 +68,16 @@
     "name": "Afrodeutsche"
   },
   {
+    "slug": "agoraphobia",
+    "name": "Agoraphobia"
+  },
+  {
     "slug": "air",
     "name": "Air"
+  },
+  {
+    "slug": "airways",
+    "name": "Airways"
   },
   {
     "slug": "akrilla",
@@ -70,6 +90,10 @@
   {
     "slug": "albert-pla",
     "name": "Albert Pla"
+  },
+  {
+    "slug": "alberto-and-garcia",
+    "name": "Alberto & Garcia"
   },
   {
     "slug": "alcala-norte",
@@ -92,12 +116,20 @@
     "name": "Alex Cameron"
   },
   {
+    "slug": "alex-francis",
+    "name": "Alex Francis"
+  },
+  {
     "slug": "alex-g",
     "name": "Alex G"
   },
   {
     "slug": "alfie-templeman",
     "name": "Alfie Templeman"
+  },
+  {
+    "slug": "alice-in-chains",
+    "name": "Alice in Chains"
   },
   {
     "slug": "alice-phoebe-lou",
@@ -116,8 +148,16 @@
     "name": "Alizzz"
   },
   {
+    "slug": "alma",
+    "name": "Alma"
+  },
+  {
     "slug": "almost-monday",
     "name": "Almost Monday"
+  },
+  {
+    "slug": "alondra-bentley",
+    "name": "Alondra Bentley"
   },
   {
     "slug": "alt-j",
@@ -152,8 +192,16 @@
     "name": "Amaral"
   },
   {
+    "slug": "amber-mark",
+    "name": "Amber Mark"
+  },
+  {
     "slug": "amenra",
     "name": "Amenra"
+  },
+  {
+    "slug": "american-authors",
+    "name": "American Authors"
   },
   {
     "slug": "amor-liquido",
@@ -188,12 +236,24 @@
     "name": "Angel Olsen"
   },
   {
+    "slug": "angel-stanich",
+    "name": "Angel Stanich"
+  },
+  {
     "slug": "angele",
     "name": "Angèle"
   },
   {
+    "slug": "anier",
+    "name": "Anier"
+  },
+  {
     "slug": "anna",
     "name": "Anna"
+  },
+  {
+    "slug": "anna-of-the-north",
+    "name": "Anna of the North"
   },
   {
     "slug": "anohni-and-the-johnsons",
@@ -214,6 +274,10 @@
   {
     "slug": "arcade-fire",
     "name": "Arcade Fire"
+  },
+  {
+    "slug": "arctic-monkeys",
+    "name": "Arctic Monkeys"
   },
   {
     "slug": "arde-bogota",
@@ -252,12 +316,20 @@
     "name": "Ashnikko"
   },
   {
+    "slug": "at-the-drive-in",
+    "name": "At The Drive-in"
+  },
+  {
     "slug": "atomic-rose",
     "name": "Atomic Rose"
   },
   {
     "slug": "aurora",
     "name": "Aurora"
+  },
+  {
+    "slug": "aurora-and-the-betrayers",
+    "name": "Aurora & The Betrayers"
   },
   {
     "slug": "autechre",
@@ -320,6 +392,10 @@
     "name": "Bad Tomato"
   },
   {
+    "slug": "badlands",
+    "name": "Badlands"
+  },
+  {
     "slug": "baiuca",
     "name": "Baiuca"
   },
@@ -332,12 +408,20 @@
     "name": "Balkan Paradise Orchestra"
   },
   {
+    "slug": "band-of-horses",
+    "name": "Band Of Horses"
+  },
+  {
     "slug": "bar-italia",
     "name": "Bar Italia"
   },
   {
     "slug": "bartees-strange",
     "name": "Bartees Strange"
+  },
+  {
+    "slug": "bastille",
+    "name": "Bastille"
   },
   {
     "slug": "battlesnake",
@@ -350,6 +434,10 @@
   {
     "slug": "baxter-dury",
     "name": "Baxter Dury"
+  },
+  {
+    "slug": "bayonne",
+    "name": "Bayonne"
   },
   {
     "slug": "be-your-own-pet",
@@ -368,20 +456,48 @@
     "name": "Beach House"
   },
   {
+    "slug": "bears-den",
+    "name": "Bear's Den"
+  },
+  {
     "slug": "beck",
     "name": "Beck"
+  },
+  {
+    "slug": "bed-rugs",
+    "name": "Bed Rugs"
   },
   {
     "slug": "belako",
     "name": "Belako"
   },
   {
+    "slug": "belle-and-sebastian",
+    "name": "Belle and Sebastian"
+  },
+  {
     "slug": "ben-harper-and-the-innocent-criminals",
     "name": "Ben Harper & The Innocent Criminals"
   },
   {
+    "slug": "ben-howard",
+    "name": "Ben Howard"
+  },
+  {
+    "slug": "ben-miller-band",
+    "name": "Ben Miller Band"
+  },
+  {
+    "slug": "benjamin-booker",
+    "name": "Benjamin Booker"
+  },
+  {
     "slug": "benjamin-clementine",
     "name": "Benjamin Clementine"
+  },
+  {
+    "slug": "benjamin-francis-leftwich",
+    "name": "Benjamin Francis Leftwich"
   },
   {
     "slug": "benson-boone",
@@ -396,6 +512,14 @@
     "name": "Bicep"
   },
   {
+    "slug": "bifannah",
+    "name": "Bifannah"
+  },
+  {
+    "slug": "biffy-clyro",
+    "name": "Biffy Clyro"
+  },
+  {
     "slug": "big-freedia",
     "name": "Big Freedia"
   },
@@ -408,12 +532,20 @@
     "name": "Bigger Splash"
   },
   {
+    "slug": "biggot",
+    "name": "Biggot"
+  },
+  {
     "slug": "bikini-kill",
     "name": "Bikini Kill"
   },
   {
     "slug": "bikoko",
     "name": "Bikôkô"
+  },
+  {
+    "slug": "biznaga",
+    "name": "Biznaga"
   },
   {
     "slug": "black-coffee",
@@ -440,12 +572,24 @@
     "name": "Black Midi"
   },
   {
+    "slug": "black-pistol-fire",
+    "name": "Black Pistol Fire"
+  },
+  {
     "slug": "black-pumas",
     "name": "Black Pumas"
   },
   {
+    "slug": "black-rebel-motorcycle-club",
+    "name": "Black Rebel Motorcycle Club"
+  },
+  {
     "slug": "blackhaine",
     "name": "Blackhaine"
+  },
+  {
+    "slug": "blake",
+    "name": "Blake"
   },
   {
     "slug": "blanco-white",
@@ -476,6 +620,10 @@
     "name": "Bloodstein"
   },
   {
+    "slug": "blue-stain",
+    "name": "Blue Stain"
+  },
+  {
     "slug": "blur",
     "name": "Blur"
   },
@@ -490,6 +638,10 @@
   {
     "slug": "bombay-bicycle-club",
     "name": "Bombay Bicycle Club"
+  },
+  {
+    "slug": "bon-iver",
+    "name": "Bon Iver"
   },
   {
     "slug": "bonobo",
@@ -556,6 +708,10 @@
     "name": "Ca7riel & Paco Amoroso"
   },
   {
+    "slug": "cage-the-elephant",
+    "name": "Cage The Elephant"
+  },
+  {
     "slug": "cala-vento",
     "name": "Cala Vento"
   },
@@ -576,8 +732,16 @@
     "name": "Çantamarta"
   },
   {
+    "slug": "capital-cities",
+    "name": "Capital Cities"
+  },
+  {
     "slug": "caribou",
     "name": "Caribou"
+  },
+  {
+    "slug": "carino",
+    "name": "Cariño"
   },
   {
     "slug": "carlita",
@@ -592,6 +756,10 @@
     "name": "Carly Rae Jepsen"
   },
   {
+    "slug": "carmen-boza",
+    "name": "Carmen Boza"
+  },
+  {
     "slug": "carolina-durante",
     "name": "Carolina Durante"
   },
@@ -600,12 +768,20 @@
     "name": "Caroline Polachek"
   },
   {
+    "slug": "carpenter-brut",
+    "name": "Carpenter Brut"
+  },
+  {
     "slug": "cat-power",
     "name": "Cat Power"
   },
   {
     "slug": "caterina-barbieri",
     "name": "Caterina Barbieri"
+  },
+  {
+    "slug": "catfish-and-the-bottleman",
+    "name": "Catfish and the Bottleman"
   },
   {
     "slug": "catnapp",
@@ -664,6 +840,10 @@
     "name": "Charlotte de Witte"
   },
   {
+    "slug": "chelsea-boots",
+    "name": "Chelsea Boots"
+  },
+  {
     "slug": "chet-faker",
     "name": "Chet Faker"
   },
@@ -698,6 +878,10 @@
   {
     "slug": "chucho-valdes",
     "name": "Chucho Valdés"
+  },
+  {
+    "slug": "churky",
+    "name": "Churky"
   },
   {
     "slug": "chvrches",
@@ -756,6 +940,10 @@
     "name": "Colectivo Da Silva"
   },
   {
+    "slug": "colin-peters",
+    "name": "Colin Peters"
+  },
+  {
     "slug": "color",
     "name": "Color"
   },
@@ -766,6 +954,18 @@
   {
     "slug": "come",
     "name": "Come"
+  },
+  {
+    "slug": "conttra",
+    "name": "Conttra"
+  },
+  {
+    "slug": "cora-novoa",
+    "name": "Cora Novoa"
+  },
+  {
+    "slug": "corizonas",
+    "name": "Corizonas"
   },
   {
     "slug": "courtney-barnett",
@@ -844,6 +1044,18 @@
     "name": "Deadletter"
   },
   {
+    "slug": "deaf-havana",
+    "name": "Deaf Havana"
+  },
+  {
+    "slug": "deap-vally",
+    "name": "Deap Vally"
+  },
+  {
+    "slug": "dear-audrey",
+    "name": "Dear Audrey"
+  },
+  {
     "slug": "death-from-above-1979",
     "name": "Death From Above 1979"
   },
@@ -868,6 +1080,10 @@
     "name": "Delaporte"
   },
   {
+    "slug": "demob-happy",
+    "name": "Demob Happy"
+  },
+  {
     "slug": "denis-sulta",
     "name": "Denis Sulta"
   },
@@ -880,6 +1096,10 @@
     "name": "Depeche Mode"
   },
   {
+    "slug": "depedro",
+    "name": "Depedro"
+  },
+  {
     "slug": "depresion-sonora",
     "name": "Depresión Sonora"
   },
@@ -888,8 +1108,16 @@
     "name": "Deus"
   },
   {
+    "slug": "die-antwoord",
+    "name": "Die Antwoord"
+  },
+  {
     "slug": "diego-del-morao",
     "name": "Diego del Morao"
+  },
+  {
+    "slug": "digitalism",
+    "name": "Digitalism"
   },
   {
     "slug": "diiv",
@@ -944,6 +1172,14 @@
     "name": "DJ Trapella"
   },
   {
+    "slug": "django-django",
+    "name": "Django Django"
+  },
+  {
+    "slug": "doblecapa",
+    "name": "Doblecapa"
+  },
+  {
     "slug": "dogstar",
     "name": "Dogstar"
   },
@@ -976,6 +1212,10 @@
     "name": "Dr. Calypso"
   },
   {
+    "slug": "dr-rubinstein",
+    "name": "Dr. Rubinstein"
+  },
+  {
     "slug": "drain-gang",
     "name": "Drain Gang"
   },
@@ -1000,6 +1240,14 @@
     "name": "Duran Duran"
   },
   {
+    "slug": "durand-jones-and-the-indications",
+    "name": "Durand Jones & The Indications"
+  },
+  {
+    "slug": "dvsn",
+    "name": "DVSN"
+  },
+  {
     "slug": "earl-sweatshirt",
     "name": "Earl Sweatshirt"
   },
@@ -1008,8 +1256,16 @@
     "name": "Editors"
   },
   {
+    "slug": "eels",
+    "name": "Eels"
+  },
+  {
     "slug": "einsturzende-neubauten",
     "name": "Einstürzende Neubauten"
+  },
+  {
+    "slug": "el-guincho",
+    "name": "El Guincho"
   },
   {
     "slug": "el-mato-a-un-policia-motorizado",
@@ -1032,6 +1288,10 @@
     "name": "Emeralds"
   },
   {
+    "slug": "empire-of-the-sun",
+    "name": "Empire Of The Sun"
+  },
+  {
     "slug": "english-teacher",
     "name": "English Teacher"
   },
@@ -1040,8 +1300,20 @@
     "name": "Enny"
   },
   {
+    "slug": "enter-shikari",
+    "name": "Enter Shikari"
+  },
+  {
+    "slug": "eric-prydz",
+    "name": "Eric Prydz"
+  },
+  {
     "slug": "erika-de-casier",
     "name": "Erika de Casier"
+  },
+  {
+    "slug": "erol-alkan",
+    "name": "Erol Alkan"
   },
   {
     "slug": "ethan-bortnick",
@@ -1080,6 +1352,14 @@
     "name": "Father John Misty"
   },
   {
+    "slug": "fatima-yamaha",
+    "name": "Fatima Yamaha"
+  },
+  {
+    "slug": "favx",
+    "name": "Favx"
+  },
+  {
     "slug": "faye-webster",
     "name": "Faye Webster"
   },
@@ -1104,8 +1384,16 @@
     "name": "Finneas"
   },
   {
+    "slug": "fizzy-soup",
+    "name": "Fizzy Soup"
+  },
+  {
     "slug": "fka-twigs",
     "name": "FKA twigs"
+  },
+  {
+    "slug": "fleet-foxes",
+    "name": "Fleet Foxes"
   },
   {
     "slug": "floating-points",
@@ -1160,20 +1448,52 @@
     "name": "Four Tet"
   },
   {
+    "slug": "foxing",
+    "name": "Foxing"
+  },
+  {
     "slug": "frank-carter-and-the-rattlesnakes",
     "name": "Frank Carter and The Rattlesnakes"
+  },
+  {
+    "slug": "frank-s-white-canvas",
+    "name": "Frank’s White Canvas"
+  },
+  {
+    "slug": "frankie-cosmos",
+    "name": "Frankie Cosmos"
+  },
+  {
+    "slug": "franz-ferdinand",
+    "name": "Franz Ferdinand"
   },
   {
     "slug": "fred-again",
     "name": "Fred again.."
   },
   {
+    "slug": "friendly-fires",
+    "name": "Friendly Fires"
+  },
+  {
     "slug": "frost-children",
     "name": "Frost Children"
   },
   {
+    "slug": "fuel-fandango",
+    "name": "Fuel Fandango"
+  },
+  {
     "slug": "fuet",
     "name": "Fuet!"
+  },
+  {
+    "slug": "full",
+    "name": "Full"
+  },
+  {
+    "slug": "fusa-nocta",
+    "name": "Fusa Nocta"
   },
   {
     "slug": "future-islands",
@@ -1196,12 +1516,24 @@
     "name": "Gabriels"
   },
   {
+    "slug": "gang-of-youth",
+    "name": "Gang Of Youth"
+  },
+  {
     "slug": "gang-of-youths",
     "name": "Gang of Youths"
   },
   {
+    "slug": "ganges",
+    "name": "Ganges"
+  },
+  {
     "slug": "garbage",
     "name": "Garbage"
+  },
+  {
+    "slug": "gary-clark-jr",
+    "name": "Gary Clark Jr."
   },
   {
     "slug": "gaz-coombes",
@@ -1218,6 +1550,14 @@
   {
     "slug": "geordie-greep",
     "name": "Geordie Greep"
+  },
+  {
+    "slug": "george-ezra",
+    "name": "George Ezra"
+  },
+  {
+    "slug": "george-fitzgerald",
+    "name": "George Fitzgerald"
   },
   {
     "slug": "gerd-janson",
@@ -1276,6 +1616,10 @@
     "name": "Goat Girl"
   },
   {
+    "slug": "gold-panda",
+    "name": "Gold Panda"
+  },
+  {
     "slug": "goldie",
     "name": "Goldie"
   },
@@ -1290,6 +1634,10 @@
   {
     "slug": "gorillaz",
     "name": "Gorillaz"
+  },
+  {
+    "slug": "gossip",
+    "name": "Gossip"
   },
   {
     "slug": "grace-ives",
@@ -1308,6 +1656,10 @@
     "name": "Gracie Abrams"
   },
   {
+    "slug": "green-day",
+    "name": "Green Day"
+  },
+  {
     "slug": "greta-van-fleet",
     "name": "Greta VAN Fleet"
   },
@@ -1320,8 +1672,16 @@
     "name": "Grimes"
   },
   {
+    "slug": "griz",
+    "name": "Griz"
+  },
+  {
     "slug": "grupo-niche",
     "name": "Grupo Niche"
+  },
+  {
+    "slug": "gruppo-di-pawklowski",
+    "name": "Gruppo di Pawklowski"
   },
   {
     "slug": "gui-aly",
@@ -1334,6 +1694,14 @@
   {
     "slug": "gustaf",
     "name": "Gustaf"
+  },
+  {
+    "slug": "haai",
+    "name": "Haai"
+  },
+  {
+    "slug": "haiku-hands",
+    "name": "Haiku Hands"
   },
   {
     "slug": "haim",
@@ -1384,6 +1752,14 @@
     "name": "Helena Gallardo"
   },
   {
+    "slug": "helena-hauff",
+    "name": "Helena Hauff"
+  },
+  {
+    "slug": "hercules-and-love-affair",
+    "name": "Hercules & Love Affair"
+  },
+  {
     "slug": "hermanos-gutierrez",
     "name": "Hermanos Gutiérrez"
   },
@@ -1422,6 +1798,10 @@
   {
     "slug": "holly-humberstone",
     "name": "Holly Humberstone"
+  },
+  {
+    "slug": "holy-bouncer",
+    "name": "Holy Bouncer"
   },
   {
     "slug": "honey-dijon",
@@ -1512,8 +1892,24 @@
     "name": "Irenegarry"
   },
   {
+    "slug": "is-tropical",
+    "name": "Is Tropical"
+  },
+  {
+    "slug": "iseo",
+    "name": "Iseo"
+  },
+  {
     "slug": "israel-fernandez",
     "name": "Israel Fernández"
+  },
+  {
+    "slug": "ivan-ferreiro",
+    "name": "Iván Ferreiro"
+  },
+  {
+    "slug": "jack-johnson",
+    "name": "Jack Johnson"
   },
   {
     "slug": "jack-white",
@@ -1528,12 +1924,28 @@
     "name": "Jade Thirlwall"
   },
   {
+    "slug": "jagwar-ma",
+    "name": "Jagwar Ma"
+  },
+  {
+    "slug": "jain",
+    "name": "Jain"
+  },
+  {
     "slug": "jalen-ngonda",
     "name": "Jalen Ngonda"
   },
   {
     "slug": "james-arthur",
     "name": "James Arthur"
+  },
+  {
+    "slug": "james-bay",
+    "name": "James Bay"
+  },
+  {
+    "slug": "james-holden-and-the-animal-spirits",
+    "name": "James Holden & The Animal Spirits"
   },
   {
     "slug": "jamie-cullum",
@@ -1548,8 +1960,16 @@
     "name": "Jamila Woods"
   },
   {
+    "slug": "janes-addiction",
+    "name": "Jane's Addiction"
+  },
+  {
     "slug": "janelle-monae",
     "name": "Janelle Monáe"
+  },
+  {
+    "slug": "japandroids",
+    "name": "Japandroids"
   },
   {
     "slug": "japanese-breakfast",
@@ -1558,6 +1978,10 @@
   {
     "slug": "jardin-de-la-croix",
     "name": "Jardín de la Croix"
+  },
+  {
+    "slug": "jasss",
+    "name": "Jasss"
   },
   {
     "slug": "jawbox",
@@ -1644,6 +2068,10 @@
     "name": "John Cale"
   },
   {
+    "slug": "john-grant",
+    "name": "John Grant"
+  },
+  {
     "slug": "john-talabot",
     "name": "John Talabot"
   },
@@ -1656,12 +2084,20 @@
     "name": "JØL"
   },
   {
+    "slug": "jon-hopkins",
+    "name": "Jon Hopkins"
+  },
+  {
     "slug": "jordan-rakei",
     "name": "Jordan Rakei"
   },
   {
     "slug": "jorja-smith",
     "name": "Jorja Smith"
+  },
+  {
+    "slug": "joseph",
+    "name": "Joseph"
   },
   {
     "slug": "josey-rebelle",
@@ -1674,6 +2110,10 @@
   {
     "slug": "juan-luis-guerra-4-40",
     "name": "Juan Luis Guerra 4.40"
+  },
+  {
+    "slug": "juan-sueiro",
+    "name": "Juan Sueiro"
   },
   {
     "slug": "julia-holter",
@@ -1704,6 +2144,10 @@
     "name": "JUNGLE dj set"
   },
   {
+    "slug": "junior-boys",
+    "name": "Junior Boys"
+  },
+  {
     "slug": "justice",
     "name": "Justice"
   },
@@ -1730,6 +2174,10 @@
   {
     "slug": "kasabian",
     "name": "Kasabian"
+  },
+  {
+    "slug": "kase-o",
+    "name": "Kase.O"
   },
   {
     "slug": "kaydy-cain",
@@ -1772,6 +2220,10 @@
     "name": "KI/KI"
   },
   {
+    "slug": "kiasmos",
+    "name": "Kiasmos"
+  },
+  {
     "slug": "kid-francescoli",
     "name": "KID Francescoli"
   },
@@ -1800,6 +2252,10 @@
     "name": "Kingfishr"
   },
   {
+    "slug": "kings-of-convenience",
+    "name": "Kings Of Convenience"
+  },
+  {
     "slug": "kings-of-leon",
     "name": "Kings of Leon"
   },
@@ -1810,6 +2266,14 @@
   {
     "slug": "knocked-loose",
     "name": "Knocked Loose"
+  },
+  {
+    "slug": "kodaline",
+    "name": "Kodaline"
+  },
+  {
+    "slug": "kokoshca",
+    "name": "Kokoshca"
   },
   {
     "slug": "krystal-klear",
@@ -1840,8 +2304,16 @@
     "name": "L'Impératrice"
   },
   {
+    "slug": "la",
+    "name": "LA"
+  },
+  {
     "slug": "la-casa-azul",
     "name": "La Casa Azul"
+  },
+  {
+    "slug": "la-dispute",
+    "name": "La Dispute"
   },
   {
     "slug": "la-femme",
@@ -1850,6 +2322,10 @@
   {
     "slug": "la-m-o-d-a",
     "name": "La M.O.D.A"
+  },
+  {
+    "slug": "la-maravillosa-orquesta-del-alcohol",
+    "name": "La Maravillosa Orquesta del Alcohol"
   },
   {
     "slug": "la-milagrosa",
@@ -1868,8 +2344,20 @@
     "name": "Ladilla Rusa"
   },
   {
+    "slug": "lala-lala",
+    "name": "Lala Lala"
+  },
+  {
+    "slug": "lali-puna",
+    "name": "Lali Puna"
+  },
+  {
     "slug": "lana-del-rey",
     "name": "Lana Del Rey"
+  },
+  {
+    "slug": "lapsley",
+    "name": "Lapsley"
   },
   {
     "slug": "larkin-poe",
@@ -1898,6 +2386,10 @@
   {
     "slug": "lcd-soundsystem",
     "name": "LCD Soundsystem"
+  },
+  {
+    "slug": "le-butcherettes",
+    "name": "Le Butcherettes"
   },
   {
     "slug": "le-tigre",
@@ -1938,6 +2430,14 @@
   {
     "slug": "let-s-eat-grandma",
     "name": "Let's Eat Grandma"
+  },
+  {
+    "slug": "lets-eat-grandma",
+    "name": "Lets Eat Grandma"
+  },
+  {
+    "slug": "lewis-capaldi",
+    "name": "Lewis Capaldi"
   },
   {
     "slug": "liam-gallagher",
@@ -2008,6 +2508,10 @@
     "name": "Lorenzo Senni"
   },
   {
+    "slug": "lori-meyers",
+    "name": "Lori Meyers"
+  },
+  {
     "slug": "los-blody",
     "name": "Los Blody"
   },
@@ -2016,8 +2520,24 @@
     "name": "Los Invaders"
   },
   {
+    "slug": "los-nastys",
+    "name": "Los Nastys"
+  },
+  {
     "slug": "los-planetas",
     "name": "Los Planetas"
+  },
+  {
+    "slug": "los-ramblings",
+    "name": "Los Ramblings"
+  },
+  {
+    "slug": "los-vinagres",
+    "name": "Los Vinagres"
+  },
+  {
+    "slug": "los-zigarros",
+    "name": "Los Zigarros"
   },
   {
     "slug": "love-of-lesbian",
@@ -2036,12 +2556,24 @@
     "name": "Loyle Carner"
   },
   {
+    "slug": "lp",
+    "name": "LP"
+  },
+  {
     "slug": "lsdxoxo",
     "name": "Lsdxoxo"
   },
   {
+    "slug": "lucia-scansetti",
+    "name": "Lucia Scansetti"
+  },
+  {
     "slug": "lucy",
     "name": "Lucy"
+  },
+  {
+    "slug": "lucy-rose",
+    "name": "Lucy Rose"
   },
   {
     "slug": "lusillon",
@@ -2058,6 +2590,10 @@
   {
     "slug": "luxi-villar",
     "name": "Luxi Villar"
+  },
+  {
+    "slug": "lykke-li",
+    "name": "Lykke Li"
   },
   {
     "slug": "m-i-a",
@@ -2092,8 +2628,16 @@
     "name": "Maesic"
   },
   {
+    "slug": "maga",
+    "name": "Maga"
+  },
+  {
     "slug": "maggie-rogers",
     "name": "Maggie Rogers"
+  },
+  {
+    "slug": "mahalo",
+    "name": "Mahalo"
   },
   {
     "slug": "maika-makovski",
@@ -2102,6 +2646,10 @@
   {
     "slug": "makaya-mccraven",
     "name": "Makaya McCraven"
+  },
+  {
+    "slug": "mall-grab",
+    "name": "Mall Grab"
   },
   {
     "slug": "mando-diao",
@@ -2114,6 +2662,10 @@
   {
     "slug": "maneskin",
     "name": "Måneskin"
+  },
+  {
+    "slug": "manic-street-preachers",
+    "name": "Manic Street Preachers"
   },
   {
     "slug": "mano-le-tough",
@@ -2160,6 +2712,10 @@
     "name": "Mark Ambor"
   },
   {
+    "slug": "marmozets",
+    "name": "Marmozets"
+  },
+  {
     "slug": "mary-anne-hobbs",
     "name": "Mary Anne Hobbs"
   },
@@ -2180,12 +2736,20 @@
     "name": "MAU P"
   },
   {
+    "slug": "mavica",
+    "name": "Mavica"
+  },
+  {
     "slug": "mavis-staples",
     "name": "Mavis Staples"
   },
   {
     "slug": "maximo-park",
     "name": "Maxïmo Park"
+  },
+  {
+    "slug": "maya-janes-coles",
+    "name": "Maya Janes Coles"
   },
   {
     "slug": "mc-carol",
@@ -2244,6 +2808,10 @@
     "name": "Meute"
   },
   {
+    "slug": "mgmt",
+    "name": "MGMT"
+  },
+  {
     "slug": "michael-bibi",
     "name": "Michael Bibi"
   },
@@ -2252,12 +2820,28 @@
     "name": "Michael Kiwanuka"
   },
   {
+    "slug": "mick-jenkins",
+    "name": "Mick Jenkins"
+  },
+  {
     "slug": "midnight-generation",
     "name": "Midnight Generation"
   },
   {
     "slug": "mikel-izal",
     "name": "Mikel Izal"
+  },
+  {
+    "slug": "miles-kane",
+    "name": "Miles Kane"
+  },
+  {
+    "slug": "milk-teeth",
+    "name": "Milk Teeth"
+  },
+  {
+    "slug": "milky-chance",
+    "name": "Milky Chance"
   },
   {
     "slug": "mimi-webb",
@@ -2276,8 +2860,8 @@
     "name": "Miss Blanche"
   },
   {
-    "slug": "miss-deep-and-039-in",
-    "name": "Miss Deep&#039;In"
+    "slug": "miss-deepin",
+    "name": "Miss Deep'In"
   },
   {
     "slug": "miss-monique",
@@ -2286,6 +2870,10 @@
   {
     "slug": "mitski",
     "name": "Mitski"
+  },
+  {
+    "slug": "mitu",
+    "name": "Mitú"
   },
   {
     "slug": "m",
@@ -2300,6 +2888,14 @@
     "name": "Moby"
   },
   {
+    "slug": "modelo-de-respuesta-polar",
+    "name": "Modelo de Respuesta Polar"
+  },
+  {
+    "slug": "moderat",
+    "name": "Moderat"
+  },
+  {
     "slug": "modest-mouse",
     "name": "Modest Mouse"
   },
@@ -2308,8 +2904,16 @@
     "name": "Mogwai"
   },
   {
+    "slug": "mokumoku",
+    "name": "Mokumoku"
+  },
+  {
     "slug": "molchat-doma",
     "name": "Molchat Doma"
+  },
+  {
+    "slug": "molina-molina",
+    "name": "Molina Molina"
   },
   {
     "slug": "molotov",
@@ -2318,6 +2922,10 @@
   {
     "slug": "mon-cher-guy",
     "name": "MON Cher GUY"
+  },
+  {
+    "slug": "monarchy",
+    "name": "Monarchy"
   },
   {
     "slug": "moonchild-sanelly",
@@ -2342,6 +2950,10 @@
   {
     "slug": "mr-kilombo",
     "name": "Mr. Kilombo"
+  },
+  {
+    "slug": "ms-lauryn-hill",
+    "name": "Ms. Lauryn Hill"
   },
   {
     "slug": "mujeres",
@@ -2392,6 +3004,10 @@
     "name": "Namasenda"
   },
   {
+    "slug": "nao",
+    "name": "Nao"
+  },
+  {
     "slug": "napalm-death",
     "name": "Napalm Death"
   },
@@ -2414,6 +3030,14 @@
   {
     "slug": "natos-y-waor",
     "name": "Natos y Waor"
+  },
+  {
+    "slug": "neil-young",
+    "name": "Neil Young"
+  },
+  {
+    "slug": "neuman",
+    "name": "Neuman"
   },
   {
     "slug": "new-order",
@@ -2444,6 +3068,10 @@
     "name": "Night Club"
   },
   {
+    "slug": "nina-coyote-eta-chico-tornando",
+    "name": "Niña Coyote Eta Chico Tornando"
+  },
+  {
     "slug": "nina-kraviz",
     "name": "Nina Kraviz"
   },
@@ -2464,6 +3092,10 @@
     "name": "Noah Kahan"
   },
   {
+    "slug": "noel-gallagher",
+    "name": "Noel Gallagher"
+  },
+  {
     "slug": "noga-erez",
     "name": "Noga Erez"
   },
@@ -2474,6 +3106,10 @@
   {
     "slug": "noisy",
     "name": "Noisy"
+  },
+  {
+    "slug": "not-my-circus",
+    "name": "Not My Circus"
   },
   {
     "slug": "nothing-but-thieves",
@@ -2504,8 +3140,24 @@
     "name": "Obongjayar"
   },
   {
+    "slug": "ochoymedio-dj",
+    "name": "Ochoymedio Dj"
+  },
+  {
     "slug": "octo-octa",
     "name": "Octo Octa"
+  },
+  {
+    "slug": "odesza",
+    "name": "Odesza"
+  },
+  {
+    "slug": "of-moths-and-stars",
+    "name": "Of Moths and Stars"
+  },
+  {
+    "slug": "ofenbach",
+    "name": "Ofenbach"
   },
   {
     "slug": "off",
@@ -2572,6 +3224,10 @@
     "name": "Pabst"
   },
   {
+    "slug": "palace",
+    "name": "Palace"
+  },
+  {
     "slug": "palaye-royale",
     "name": "Palaye Royale"
   },
@@ -2582,6 +3238,10 @@
   {
     "slug": "paloma-mami",
     "name": "Paloma Mami"
+  },
+  {
+    "slug": "paracusia",
+    "name": "Paracusia"
   },
   {
     "slug": "parcels",
@@ -2640,6 +3300,14 @@
     "name": "Perfume"
   },
   {
+    "slug": "perfume-genius",
+    "name": "Perfume Genius"
+  },
+  {
+    "slug": "perry-farrells-kind-heaven-orchestra",
+    "name": "Perry Farrell's Kind Heaven Orchestra"
+  },
+  {
     "slug": "persia-holder",
     "name": "Persia Holder"
   },
@@ -2652,6 +3320,10 @@
     "name": "Peter Fox"
   },
   {
+    "slug": "peter-bjorn-and-john",
+    "name": "Peter, Björn and John"
+  },
+  {
     "slug": "petti",
     "name": "Petti"
   },
@@ -2662,6 +3334,10 @@
   {
     "slug": "phoenix",
     "name": "Phoenix"
+  },
+  {
+    "slug": "photay",
+    "name": "Photay"
   },
   {
     "slug": "pi-l-t",
@@ -2678,6 +3354,10 @@
   {
     "slug": "piem",
     "name": "Piem"
+  },
+  {
+    "slug": "pierce-brothers",
+    "name": "Pierce Brothers"
   },
   {
     "slug": "pierre-kwenders",
@@ -2700,6 +3380,10 @@
     "name": "Pional"
   },
   {
+    "slug": "pip-blom",
+    "name": "Pip Blom"
+  },
+  {
     "slug": "pixey",
     "name": "Pixey"
   },
@@ -2714,6 +3398,10 @@
   {
     "slug": "placebo",
     "name": "Placebo"
+  },
+  {
+    "slug": "plastic-people",
+    "name": "Plastic People"
   },
   {
     "slug": "playa-cuberris",
@@ -2736,8 +3424,20 @@
     "name": "Pond"
   },
   {
+    "slug": "porches",
+    "name": "Porches"
+  },
+  {
     "slug": "porridge-radio",
     "name": "Porridge Radio"
+  },
+  {
+    "slug": "portugal-the-man",
+    "name": "Portugal. The Man"
+  },
+  {
+    "slug": "post-malone",
+    "name": "Post Malone"
   },
   {
     "slug": "primal-scream",
@@ -2752,8 +3452,16 @@
     "name": "Priya Ragu"
   },
   {
+    "slug": "prophets-of-rage",
+    "name": "Prophets Of Rage"
+  },
+  {
     "slug": "prospa",
     "name": "Prospa"
+  },
+  {
+    "slug": "public-service-broadcasting",
+    "name": "Public Service Broadcasting"
   },
   {
     "slug": "pulp",
@@ -2788,8 +3496,24 @@
     "name": "Quimi Portet"
   },
   {
+    "slug": "quique-gonzalez",
+    "name": "Quique Gonzalez"
+  },
+  {
+    "slug": "rag-n-bone-man",
+    "name": "Rag'n'Bone Man"
+  },
+  {
     "slug": "ralphie-choo",
     "name": "Ralphie Choo"
+  },
+  {
+    "slug": "rancid",
+    "name": "Rancid"
+  },
+  {
+    "slug": "rat-boy",
+    "name": "Rat Boy"
   },
   {
     "slug": "ravyn-lenae",
@@ -2798,6 +3522,14 @@
   {
     "slug": "raye",
     "name": "Raye"
+  },
+  {
+    "slug": "re-tros",
+    "name": "Re Tros"
+  },
+  {
+    "slug": "real-estate",
+    "name": "Real Estate"
   },
   {
     "slug": "recycled-j",
@@ -2840,8 +3572,16 @@
     "name": "Reneé Rapp"
   },
   {
+    "slug": "repion",
+    "name": "Repion"
+  },
+  {
     "slug": "residente",
     "name": "Residente"
+  },
+  {
+    "slug": "rews",
+    "name": "Rews"
   },
   {
     "slug": "richard-dawson",
@@ -2850,6 +3590,14 @@
   {
     "slug": "richie-hawtin",
     "name": "Richie Hawtin"
+  },
+  {
+    "slug": "richie-hawtin-close",
+    "name": "Richie Hawtin CLOSE"
+  },
+  {
+    "slug": "rick-and-vera",
+    "name": "Rick & Vera"
   },
   {
     "slug": "ride",
@@ -2872,8 +3620,16 @@
     "name": "Rio Kosta"
   },
   {
+    "slug": "rival-sons",
+    "name": "Rival Sons"
+  },
+  {
     "slug": "robbie-williams",
     "name": "Robbie Williams"
+  },
+  {
+    "slug": "robyn",
+    "name": "Robyn"
   },
   {
     "slug": "rocio-saiz",
@@ -2888,12 +3644,20 @@
     "name": "Role Model"
   },
   {
+    "slug": "rolling-blackouts-c-f",
+    "name": "Rolling Blackouts C.F"
+  },
+  {
     "slug": "rolling-blackouts-coastal-fever",
     "name": "Rolling Blackouts Coastal Fever"
   },
   {
     "slug": "romy",
     "name": "Romy"
+  },
+  {
+    "slug": "rone",
+    "name": "Rone"
   },
   {
     "slug": "rosalia",
@@ -2904,8 +3668,16 @@
     "name": "Royal Blood"
   },
   {
+    "slug": "royal-republic",
+    "name": "Royal Republic"
+  },
+  {
     "slug": "royel-otis",
     "name": "Royel Otis"
+  },
+  {
+    "slug": "royksopp",
+    "name": "Röyksopp"
   },
   {
     "slug": "rozalen",
@@ -2920,6 +3692,10 @@
     "name": "Rufus Du Sol"
   },
   {
+    "slug": "rufus-t-firefly",
+    "name": "Rufus T. Firefly"
+  },
+  {
     "slug": "run-the-jewels",
     "name": "Run the Jewels"
   },
@@ -2930,6 +3706,10 @@
   {
     "slug": "russian-red",
     "name": "Russian RED"
+  },
+  {
+    "slug": "ryan-adams",
+    "name": "Ryan Adams"
   },
   {
     "slug": "s-candalo",
@@ -2972,6 +3752,10 @@
     "name": "Sampa the Great"
   },
   {
+    "slug": "sampha",
+    "name": "Sampha"
+  },
+  {
     "slug": "sandra-monfort",
     "name": "Sandra Monfort"
   },
@@ -2982,6 +3766,18 @@
   {
     "slug": "santa-salut",
     "name": "Santa Salut"
+  },
+  {
+    "slug": "saoirse",
+    "name": "Saoirse"
+  },
+  {
+    "slug": "savages",
+    "name": "Savages"
+  },
+  {
+    "slug": "sbtrkt",
+    "name": "SBTRKT"
   },
   {
     "slug": "scarypoolparty",
@@ -3024,12 +3820,20 @@
     "name": "Sex Pistols feat. Frank Carter"
   },
   {
+    "slug": "sexy-zebras",
+    "name": "Sexy Zebras"
+  },
+  {
     "slug": "sexyy-red",
     "name": "Sexyy RED"
   },
   {
     "slug": "sfdk",
     "name": "Sfdk"
+  },
+  {
+    "slug": "sg-lewis",
+    "name": "SG Lewis"
   },
   {
     "slug": "shame",
@@ -3076,6 +3880,10 @@
     "name": "Sila Lua"
   },
   {
+    "slug": "sir-was",
+    "name": "Sir Was"
+  },
+  {
     "slug": "skrillex",
     "name": "Skrillex"
   },
@@ -3086,6 +3894,10 @@
   {
     "slug": "slauson-malone",
     "name": "Slauson Malone"
+  },
+  {
+    "slug": "slaves",
+    "name": "Slaves"
   },
   {
     "slug": "sleaford-mods",
@@ -3102,6 +3914,10 @@
   {
     "slug": "slowthai",
     "name": "Slowthai"
+  },
+  {
+    "slug": "snow-patrol",
+    "name": "Snow Patrol"
   },
   {
     "slug": "soccer-mommy",
@@ -3122,6 +3938,10 @@
   {
     "slug": "son-mieux",
     "name": "Son Mieux"
+  },
+  {
+    "slug": "sophie-hunger",
+    "name": "Sophie Hunger"
   },
   {
     "slug": "soul-glo",
@@ -3172,6 +3992,10 @@
     "name": "Stacey Ryan"
   },
   {
+    "slug": "star-slinger",
+    "name": "Star Slinger"
+  },
+  {
     "slug": "stay-homas",
     "name": "Stay Homas"
   },
@@ -3186,6 +4010,10 @@
   {
     "slug": "stereolab",
     "name": "Stereolab"
+  },
+  {
+    "slug": "stereophonics",
+    "name": "Stereophonics"
   },
   {
     "slug": "stone",
@@ -3260,6 +4088,14 @@
     "name": "Teddy Swims"
   },
   {
+    "slug": "temples",
+    "name": "Temples"
+  },
+  {
+    "slug": "ten-bears",
+    "name": "Ten Bears"
+  },
+  {
     "slug": "teo-planell",
     "name": "Teo Planell"
   },
@@ -3280,6 +4116,10 @@
     "name": "The Amazons"
   },
   {
+    "slug": "the-amsterdammers",
+    "name": "The Amsterdammers"
+  },
+  {
     "slug": "the-armed",
     "name": "The Armed"
   },
@@ -3292,12 +4132,20 @@
     "name": "The Beths"
   },
   {
+    "slug": "the-big-moon",
+    "name": "The Big Moon"
+  },
+  {
     "slug": "the-black-crowes",
     "name": "The Black Crowes"
   },
   {
     "slug": "the-black-keys",
     "name": "The Black Keys"
+  },
+  {
+    "slug": "the-black-madonna",
+    "name": "The Black Madonna"
   },
   {
     "slug": "the-blaze",
@@ -3318,6 +4166,14 @@
   {
     "slug": "the-caretaker",
     "name": "The Caretaker"
+  },
+  {
+    "slug": "the-cat-empire",
+    "name": "The Cat Empire"
+  },
+  {
+    "slug": "the-chemical-brothers",
+    "name": "The Chemical Brothers"
   },
   {
     "slug": "the-comet-is-coming",
@@ -3344,6 +4200,10 @@
     "name": "THE Heavy"
   },
   {
+    "slug": "the-hives",
+    "name": "The Hives"
+  },
+  {
     "slug": "the-hu",
     "name": "The Hu"
   },
@@ -3358,6 +4218,10 @@
   {
     "slug": "the-killers",
     "name": "The Killers"
+  },
+  {
+    "slug": "the-kills",
+    "name": "The Kills"
   },
   {
     "slug": "the-kooks",
@@ -3380,6 +4244,10 @@
     "name": "The Linda Lindas"
   },
   {
+    "slug": "the-lumineers",
+    "name": "The Lumineers"
+  },
+  {
     "slug": "the-messthetics-and-james-brandon-lewis",
     "name": "The Messthetics & James Brandon Lewis"
   },
@@ -3396,8 +4264,16 @@
     "name": "The National"
   },
   {
+    "slug": "the-ninth-wave",
+    "name": "The Ninth Wave"
+  },
+  {
     "slug": "the-offspring",
     "name": "The Offspring"
+  },
+  {
+    "slug": "the-parrots",
+    "name": "The Parrots"
   },
   {
     "slug": "the-prodigy",
@@ -3416,12 +4292,20 @@
     "name": "The Sherlocks"
   },
   {
+    "slug": "the-slow-readers-club",
+    "name": "The Slow Readers Club"
+  },
+  {
     "slug": "the-smashing-pumpkins",
     "name": "The Smashing Pumpkins"
   },
   {
     "slug": "the-smile",
     "name": "The Smile"
+  },
+  {
+    "slug": "the-snuts",
+    "name": "The Snuts"
   },
   {
     "slug": "the-soft-pink-truth",
@@ -3436,8 +4320,16 @@
     "name": "The Struts"
   },
   {
+    "slug": "the-strypes",
+    "name": "The Strypes"
+  },
+  {
     "slug": "the-teskey-brothers",
     "name": "THE Teskey Brothers"
+  },
+  {
+    "slug": "the-twilight-sad",
+    "name": "The Twilight Sad"
   },
   {
     "slug": "the-tyets",
@@ -3472,6 +4364,14 @@
     "name": "The Wedding Present"
   },
   {
+    "slug": "the-white-buffalo",
+    "name": "The White Buffalo"
+  },
+  {
+    "slug": "the-who",
+    "name": "The Who"
+  },
+  {
     "slug": "the-wombats",
     "name": "The Wombats"
   },
@@ -3500,6 +4400,10 @@
     "name": "Tim Reaper"
   },
   {
+    "slug": "tokimonsta",
+    "name": "Tokimonsta"
+  },
+  {
     "slug": "tokischa",
     "name": "Tokischa"
   },
@@ -3510,6 +4414,10 @@
   {
     "slug": "tom-odell",
     "name": "Tom Odell"
+  },
+  {
+    "slug": "tomas-mayo",
+    "name": "Tomás Mayo"
   },
   {
     "slug": "tomberlin",
@@ -3536,12 +4444,28 @@
     "name": "Touché Amoré"
   },
   {
+    "slug": "toundra",
+    "name": "Toundra"
+  },
+  {
+    "slug": "tourist",
+    "name": "Tourist"
+  },
+  {
+    "slug": "tourjets",
+    "name": "Tourjets"
+  },
+  {
     "slug": "tove-lo",
     "name": "Tove Lo"
   },
   {
     "slug": "travis-birds",
     "name": "Travis Birds"
+  },
+  {
+    "slug": "trentem-ller",
+    "name": "Trentemøller"
   },
   {
     "slug": "triangulo-de-amor-bizarro",
@@ -3584,6 +4508,10 @@
     "name": "Twenty One Pilots"
   },
   {
+    "slug": "twin-atlantic",
+    "name": "Twin Atlantic"
+  },
+  {
     "slug": "two-door-cinema-club",
     "name": "Two Door Cinema Club"
   },
@@ -3612,6 +4540,10 @@
     "name": "Underworld"
   },
   {
+    "slug": "unkle",
+    "name": "Unkle"
+  },
+  {
     "slug": "unknown-mortal-orchestra",
     "name": "Unknown Mortal Orchestra"
   },
@@ -3628,8 +4560,16 @@
     "name": "Valentina Magaletti"
   },
   {
+    "slug": "valeras",
+    "name": "Valeras"
+  },
+  {
     "slug": "vampire-weekend",
     "name": "Vampire Weekend"
+  },
+  {
+    "slug": "veintiuno",
+    "name": "Veintiuno"
   },
   {
     "slug": "velmondo",
@@ -3644,12 +4584,20 @@
     "name": "Verushka"
   },
   {
+    "slug": "vetusta-morla",
+    "name": "Vetusta Morla"
+  },
+  {
     "slug": "viagra-boys",
     "name": "Viagra Boys"
   },
   {
     "slug": "victor-carre-b2b-body-o",
     "name": "Victor Carré B2B Body-O"
+  },
+  {
+    "slug": "victor-santana",
+    "name": "Victor Santana"
   },
   {
     "slug": "villagers",
@@ -3662,6 +4610,10 @@
   {
     "slug": "villano-antillano",
     "name": "Villano Antillano"
+  },
+  {
+    "slug": "vince-staples",
+    "name": "Vince Staples"
   },
   {
     "slug": "vintage-trouble",
@@ -3684,12 +4636,24 @@
     "name": "Vladislav Delay"
   },
   {
+    "slug": "walk-off-the-earth",
+    "name": "Walk Off The Earth"
+  },
+  {
     "slug": "walls",
     "name": "Walls"
   },
   {
     "slug": "warpaint",
     "name": "Warpaint"
+  },
+  {
+    "slug": "was",
+    "name": "WAS"
+  },
+  {
+    "slug": "washed-out",
+    "name": "Washed Out"
   },
   {
     "slug": "waxahatchee",
@@ -3716,12 +4680,40 @@
     "name": "Weyes Blood"
   },
   {
+    "slug": "whispering-sons",
+    "name": "Whispering Sons"
+  },
+  {
+    "slug": "whywhyka",
+    "name": "WhywhyKa"
+  },
+  {
+    "slug": "wilco",
+    "name": "Wilco"
+  },
+  {
+    "slug": "wild-beasts",
+    "name": "Wild Beasts"
+  },
+  {
+    "slug": "wild-front",
+    "name": "Wild Front"
+  },
+  {
     "slug": "will-kolak",
     "name": "Will Kolak"
   },
   {
     "slug": "wolf-alice",
     "name": "Wolf Alice"
+  },
+  {
+    "slug": "wolfmother",
+    "name": "Wolfmother"
+  },
+  {
+    "slug": "woods",
+    "name": "Woods"
   },
   {
     "slug": "wunderhouse",
@@ -3736,6 +4728,14 @@
     "name": "Xavi Fornaguera"
   },
   {
+    "slug": "xavier-rudd",
+    "name": "Xavier Rudd"
+  },
+  {
+    "slug": "xoel-lopez",
+    "name": "Xoel Lopez"
+  },
+  {
     "slug": "xsakara",
     "name": "XSakara"
   },
@@ -3746,6 +4746,10 @@
   {
     "slug": "yawners",
     "name": "Yawners"
+  },
+  {
+    "slug": "yazz-x-b-mywingz",
+    "name": "yazz x b-mywingz"
   },
   {
     "slug": "yeah-yeah-yeahs",
@@ -3764,8 +4768,20 @@
     "name": "Yeule"
   },
   {
+    "slug": "ylia",
+    "name": "Ylia"
+  },
+  {
     "slug": "yo-la-tengo",
     "name": "Yo La Tengo"
+  },
+  {
+    "slug": "yonaka",
+    "name": "Yonaka"
+  },
+  {
+    "slug": "young-fathers",
+    "name": "Young Fathers"
   },
   {
     "slug": "yousuke-yukimatsu",
